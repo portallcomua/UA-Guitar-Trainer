@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name: UA Guitar Trainer
+ * Update URI: https://github.com/portallcomua/UA-Guitar-Trainer
  * Description: Гітарний тренажер, PWA, рекламодавці. Пріоритет реальних семплів (SF2/FreePats), резервна KS-генерація.
  * Version: 3.1.0
  * Author: UA Tools
@@ -1290,3 +1291,5 @@ final class UA_Guitar_Trainer_3 {
 }
 
 new UA_Guitar_Trainer_3();
+require_once __DIR__ . '/ua-repo-updater.php';
+new UA_Repo_Updater( __FILE__, 'portallcomua/UA-Guitar-Trainer', 'ua-guitar-trainer', '3.1.0', 'ua-guitar-trainer.zip', 'UA Guitar Trainer' );
